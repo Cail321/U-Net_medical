@@ -27,6 +27,7 @@ run/
 
 # Data
 Kvasir-SEG/
+VOCdevkit/
 *.zip
 
 # OS
